@@ -119,7 +119,7 @@ def main() -> None:
                     class_name = result.names[class_id]
 
                 #ตรวจสอบเฉพาะพฤติกรรมที่ต้องสงสัย
-                    if class_name in ['Suspicious', 'rob', 'stealing']:
+                    if class_name in ['Suspicious', 'rob', 'shoplifting']:
                         current_time = time.time()
                         last_time = last_alert_time.get(class_name, 0)
                         
