@@ -1,6 +1,23 @@
+# Environment & Secrets
 .env
+.env.*
+!.env.example
+
+# Model weights & datasets
 best.pt
-__pycache__
-.qodo
-config.py
 data/
+
+# Python caches & virtual environments
+*.pyc
+*.pyo
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime / generated media outputs
+alert_image.jpg
+*.mp4
+
+# Tooling
+.qodo
