@@ -23,7 +23,7 @@ logger = logging.getLogger(__name__)
 BASE_DIR = Path(__file__).resolve().parent
 DEFAULT_ENV_PATH = BASE_DIR / ".env"
 DEFAULT_LINE_API_URL = "https://api.line.me/v2/bot/message/push"
-DEFAULT_ALERT_CLASSES = ("Suspicious", "rob", "shoplifting")
+DEFAULT_ALERT_CLASSES = ("Suspicious", "Robbery", "Shoplifting")
 
 _TRUTHY = frozenset({"1", "true", "yes", "on"})
 _FALSY = frozenset({"0", "false", "no", "off"})
@@ -231,7 +231,7 @@ RTSP_URL: str = build_rtsp_url(
 # ==============================
 # YOLOv11 & Tracking Configuration
 # ==============================
-MODEL_PATH: Path = _get_path("MODEL_PATH", BASE_DIR / "best.pt")
+MODEL_PATH: Path = Path(r"D:\MC Special Project\Results\exp2_results_v1\weights\best.pt")
 DEVICE: str = _get_str("DEVICE", "auto")
 HALF_PRECISION: bool = _get_bool("HALF_PRECISION", True)
 IMG_SIZE: int = _get_int("IMG_SIZE", 640)
