@@ -88,7 +88,7 @@ def load_model(
             source=dummy,
             imgsz=target_imgsz,
             device=resolved_device,
-            half=use_half,
+            quantize=16 if use_half else 32,
             verbose=False,
         )
         logger.info("Model warmup complete")
@@ -476,7 +476,7 @@ def main() -> None:
                 conf=config.CONF_THRESHOLD,
                 imgsz=config.IMG_SIZE,
                 device=device,
-                half=use_half,
+                quantize=16 if use_half else 32,
                 verbose=False,
             )
             result = results[0]
