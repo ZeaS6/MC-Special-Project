@@ -231,7 +231,7 @@ RTSP_URL: str = build_rtsp_url(
 # ==============================
 # YOLOv11 & Tracking Configuration
 # ==============================
-MODEL_PATH: Path = Path(r"D:\MC Special Project\Results\exp2_results_v1\weights\best.pt")
+MODEL_PATH: Path = Path(r"D:\MC Special Project\Results\exp1_yolo11s_results\weights\best.pt")
 DEVICE: str = _get_str("DEVICE", "auto")
 HALF_PRECISION: bool = _get_bool("HALF_PRECISION", True)
 IMG_SIZE: int = _get_int("IMG_SIZE", 640)
